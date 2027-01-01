@@ -12,7 +12,7 @@ When a window enters full screen, the menu bar hides automatically. Move the poi
 
 *Illustration of the two full-screen menu states.*
 
-## A dedicated panel for Sequoia
+## A dedicated panel for all versions
 
 Hover over a window’s **green button** to open the panel. Eight icons show where your window will go, and a blue highlight follows the pointer. Hold **Alt** for corner layouts and centring, or select the bottom row for full-screen options.
 
