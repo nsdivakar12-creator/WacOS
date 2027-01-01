@@ -1,6 +1,32 @@
 # WacOS (Mac like UI in Windows)
 # updated 74 build(latest)
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/renzyxreal/WacOS/build-74/docs/logo-256.png" alt="WacOS Logo" width="150" height="150">
+
+<h1>WacOS Enhanced Edition</h1>
+
+<p>A refined macOS experience for Windows 11.</p>
+
+<a href="https://github.com/nsdivakar12-creator/WacOS/releases/latest">
+  <img src="https://img.shields.io/badge/Download-Latest_Version-0078D4?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://github.com/nsdivakar12-creator/WacOS/releases">
+  <img src="https://img.shields.io/badge/View-All_Releases-24292F?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Windows-11-0078D4?style=flat-square">
+<img src="https://img.shields.io/badge/Build-74-success?style=flat-square">
+<img src="https://img.shields.io/badge/Bug_Fixes-15+-orange?style=flat-square">
+
+</div>
+
+---
+
 **Community update for Windows 11 x64 · Based on [WacOS Build 74](https://github.com/renzyxreal/WacOS/releases/tag/build-74)**
 
 I built a dedicated window layout panel for Sequoia and a Smart Menu Bar that gets out of the way in full screen. I also fixed **15+ bugs and visual glitches**, including the delay when starting uploads and downloads.
