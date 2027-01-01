@@ -1,4 +1,4 @@
-# WacOS Sequoia
+# WacOS (Mac like UI in Windows)
 
 **Community update for Windows 11 x64 · Based on [WacOS Build 74](https://github.com/renzyxreal/WacOS/releases/tag/build-74)**
 
