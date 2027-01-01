@@ -1,4 +1,6 @@
 [README (3).md](https://github.com/user-attachments/files/37076420/README.3.md)
+# WacOS-with-original-apple-logo-and-MenuBar-fix-LATEST-74-BUILD-
+
 # WacOS Sequoia update
 
 **Community build for Windows 11 x64 · Based on WacOS Build 74**
