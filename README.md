@@ -1,4 +1,4 @@
-# WacOS (Mac like UI in Windows updated 74 build(latest))
+# WacOS (Mac like UI in Windows 74 build(latest))
 
 
 <div align="center">
